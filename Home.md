@@ -16,7 +16,7 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
     * Year-End Cash Balance
     * Estimated Taxable Income
     * Shareholder Book & Goodwill Balances
-* The system will distinguish between users with read or write capabilities
+* The system will distinguish between user permissions
 * The system will produce audit trails
 * The system will follow compliance regulations
 * The user can see visualized estimated taxable income
