@@ -26,7 +26,7 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 
 ***
 
-**Technologies Used**
+# Technologies Used
 
 * Azure SQL - central repository used for storing actuals/data
 * Power BI Dataflow - this will be used for ETL and feeding the dashboard itself
@@ -38,7 +38,7 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 
 # Team Communication 
  * (Victor Stoneburner)
-* The team is using a mixture of microsoft teams to communicate with kittleson and discord/imessage for communicatition within the team
+* The team is using a mixture of microsoft teams to communicate with Kittleson and discord/imessage for communicatition within the team
 
 ***
 
@@ -50,6 +50,8 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 * Tyler Gregory - tmg8962@uncw.edu (Developer)
 * Dimitri Montgomery - djm9825@uncw.edu (Developer)
 * Victor Stoneburner - vts2963@uncw.edu (Developer)
+
+***
 
 # Platform
 *The software will be developed as a web application, It will include:
