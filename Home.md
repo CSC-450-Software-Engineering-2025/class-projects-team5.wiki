@@ -42,7 +42,7 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 
 ***
 
-#Team Members
+# Team Members
  * (Victor Stoneburner)
 * Joshua Bare - jbb2525@uncw.edu (Project Manager)
 * Charlie Riesmeyer - C.riesmeyer7@outlook.com (Lead Developer)
