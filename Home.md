@@ -59,10 +59,12 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
     * A browser based tool used by accounting staff
     * A power BI dashboard integrated in the web application for visualization purposes
 #Implementation Technologies
-* Programming Languages: Python, Javascript
+* Programming Languages: Python, Javascript, Java
    * Frameworks/Tools:
         * SQL (Azure) - data storage
         * Power BI - dashboard/visualization
         * ETL - data ingestion
-        * ML Library - Used for forecasting model
+        * React - front-end web interface
+        * Spring Boot - API and backend in Java
+        * Python ML Library (huggingface/scikit learn) - Used for forecasting model
    * Hosting platform - Microsoft Azure Cloud
