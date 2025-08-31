@@ -54,7 +54,7 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 ***
 
 # Platform
-*The software will be developed as a web application, It will include:
+* The software will be developed as a web application, It will include:
     * A browser based tool used by accounting staff
     * A power BI dashboard integrated in the web application for visualization purposes
 #Implementation Technologies
