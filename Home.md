@@ -1,7 +1,7 @@
 
 **Description**
 
-The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboards of their accounting, compliance, and financial data. The user is the Kittelson Accounting Department and their executives. The tool is designed as a decision support system that enables leadership to manage the complex and sometimes conflicting priorities of financial stewardship, regulatory compliance, and employee rewards.
+The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboards of their accounting, compliance, and financial data. The user is the Kittelson Accounting Department and their executives. The tool is designed as a decision support system that enables leadership to manage the complex and sometimes conflicting priorities of financial stewardship, regulatory compliance, and employee rewards. This project will use Kittelson's own databse system
 
 ***
 
@@ -25,3 +25,39 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 * The users will receive automated scenario outlook based off of forecasted data
 
 ***
+
+**Technologies Used**
+
+*Azure SQL - central repository used for storing actuals/data
+*Power BI Dataflow - this will be used for ETL and feeding the dashboard itself
+*Deltek ERP - Kittleson's source system for accounting data
+*Web-Based tool (custom built usiing a JavaScript Framework) - used for data entry forms/ accounting input interface
+*Power BI Integration - used for visualization and export of forecasts and the dashboard itself
+
+***
+
+# Team Communication 
+ * (Victor Stoneburner)
+*The team is using a mixture of microsoft teams to communicate with kittleson and discord/imessage for communicatition within the team
+
+#Team Members
+ *(Victor Stoneburner)
+* Joshua Bare - jbb2525@uncw.edu (Project Manager)
+* Charlie Riesmeyer - C.riesmeyer7@outlook.com (Lead Developer)
+* Liam Frey - lmf4222@uncw.edu (Developer)
+* Tyler Gregory - tmg8962@uncw.edu (Developer)
+* Dimitri Montgomery - djm9825@uncw.edu (Developer)
+* Victor Stoneburner - vts2963@uncw.edu (Developer)
+
+# Platform
+*The software will be developed as a web application, It will include:
+    *A browser based tool used by accounting staff
+    *A power BI dashboard integrated in the web application for visualization purposes
+#Implementation Technologies
+*Programming Languages: Python, Javascript
+   *Frameworks/Tools:
+        *SQL (Azure) - data storage
+        *Power BI - dashboard/visualization
+        *ETL - data ingestion
+        *ML Library - Used for forecasting model
+   *Hosting platform - Microsoft Azure Cloud
