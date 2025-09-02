@@ -1,12 +1,13 @@
 
 **Description**
 
-The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboards of their accounting, compliance, and financial data. The user is the Kittelson Accounting Department and their executives. The tool is designed as a decision support system that enables leadership to manage the complex and sometimes conflicting priorities of financial stewardship, regulatory compliance, and employee rewards. This project will use Kittelson's own databse system
+The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboards of their accounting, compliance, and financial data. The user is the Kittelson Accounting Department and their executives. The tool is designed as a decision support system that enables leadership to manage the complex and sometimes conflicting priorities of financial stewardship, regulatory compliance, and employee rewards. This project will use Kittelson's own databse system (Charles Riesmeyer)
 
 ***
 
 **Feature List**
 
+(Charles Riesmeyer)
 * Users can view dashboards of accounting and financial data
 * Users can input data to be analyzed and displayed
 * Users can see forecasted 
@@ -30,8 +31,8 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 
 * Azure SQL - central repository used for storing actuals/data
 * Deltek ERP/InfoSis will feed into Kittleson & Associates's main db which we will get a copy of - Kittleson's source system for accounting data (Joshua Bare)
-
-* Web-Based tool - used for financial forecasting which allows users to see visualized dashboards and control user inputs (Joshua Bare)
+* Web-Based tool - used for financial forecasting which allows users to see visualized dashboards and control user inputs 
+(Joshua Bare)
 1.  Java backend (Joshua Bare)
 1.  Spring Boot API
 1.  Python microservice that Spring Boot API will call
