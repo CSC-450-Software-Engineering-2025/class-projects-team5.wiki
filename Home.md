@@ -29,7 +29,6 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 # Technologies Used
 
 * Azure SQL - central repository used for storing actuals/data
-* Power BI Dataflow - this will be used for ETL and feeding the dashboard itself
 * Deltek ERP/InfoSis will feed into Kittleson & Associates's main db which we will get a copy of - Kittleson's source system for accounting data (Joshua Bare)
 
 * Web-Based tool - used for financial forecasting which allows users to see visualized dashboards and control user inputs (Joshua Bare)
@@ -41,8 +40,6 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 1.  React Front-end
 1.  Containerize and they will deploy on Azure. 
 
-
-* Power BI Integration - used for visualization and export of forecasts and the dashboard itself
 
 ***
 
@@ -72,8 +69,6 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 * Programming Languages: Python, Javascript, Java
    * Frameworks/Tools:
         * SQL (Azure) - data storage
-        * Power BI - dashboard/visualization
-        * ETL - data ingestion
         * React - front-end web interface
         * Spring Boot - API and backend in Java
         * Python ML Library (huggingface/scikit learn) - Used for forecasting model
