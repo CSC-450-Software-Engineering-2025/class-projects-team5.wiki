@@ -40,7 +40,6 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 1.  We can use Hugging Face models already built
 1.  React Front-end
 1.  Containerize and they will deploy on Azure. 
-***
 
 
 * Power BI Integration - used for visualization and export of forecasts and the dashboard itself
