@@ -1,7 +1,15 @@
-# Accounting Role Dashboard (Dimitri and Tyler)
+**Accounting Role Dashboard (Dimitri and Tyler)**
 
-# Pulse Dashboard (Liam and Victor)
+***
 
-# Board Dashboard (Bare and Charlie)
+**Pulse Dashboard (Liam and Victor)**
 
-# Dashboard Error Page (Bare and Charlie)
+***
+
+**Board Dashboard (Bare and Charlie)**
+
+***
+
+**Dashboard Error Page (Bare and Charlie)**
+
+***
