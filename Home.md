@@ -10,6 +10,7 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 **Feature List**
 
 (Charles Riesmeyer)
+
 * Users can view dashboards of accounting and financial data
 * Users can input data to be analyzed and displayed
 * Users can see forecasted 
@@ -47,13 +48,16 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 ***
 
 # Team Communication 
- * (Victor Stoneburner)
-* The team is using a mixture of microsoft teams to communicate with Kittleson and discord/imessage for communicatition within the team
+(Victor Stoneburner)
+
+* The team is using a mixture of microsoft teams to communicate with Kittleson and imessage for communicatition within the team. 
+* (Charles Riesmeyer/Joshua Bare) We also have a shared google drive folder for planning, documentation, and meeting notes.
 
 ***
 
 # Team Members
- * (Victor Stoneburner)
+(Victor Stoneburner)
+
 * Joshua Bare - jbb2525@uncw.edu (Project Manager)
 * Charlie Riesmeyer - C.riesmeyer7@outlook.com (Lead Developer)
 * Liam Frey - lmf4222@uncw.edu (Developer)
@@ -64,10 +68,11 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 ***
 
 # Platform
-* (Victor Stoneburner)
-* The software will be developed as a web application, It will include:
-    * A browser based tool used by accounting staff
-    * A power BI dashboard integrated in the web application for visualization purposes
+(Victor Stoneburner)
+
+* The software will be developed as an internal web application, It will include:
+    * Dashboard for financial data forecasting
+    * Various input fields depending on user permissions
 # Implementation Technologies
 * Programming Languages: Python, Javascript, Java
    * Frameworks/Tools:
