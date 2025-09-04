@@ -4,9 +4,10 @@
 
 **Pulse Dashboard (Liam and Victor)**
 
-<img width="700" height="450" alt="Screenshot 2025-09-04 at 1 03 39 PM" src="https://github.com/user-attachments/assets/1913d2b4-9513-4a77-b3a6-b63b1d559494" />
+<img width="650" height="450" alt="Screenshot 2025-09-04 at 1 21 33 PM" src="https://github.com/user-attachments/assets/e513da6d-b6ff-406c-8494-26982cb9d539" />
 
-<img width="700" height="450" alt="Screenshot 2025-09-04 at 1 00 55 PM" src="https://github.com/user-attachments/assets/86c0e053-62aa-435f-ad9d-63e058111be2" />
+<img width="650" height="450" alt="Screenshot 2025-09-04 at 1 22 04 PM" src="https://github.com/user-attachments/assets/f5e78898-c171-44f9-8fc2-80b703176292" />
+
 
 
 ***
