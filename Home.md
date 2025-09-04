@@ -1,13 +1,12 @@
 
-**Description**
+# Description
 
 (Charles Riesmeyer)
 
 The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboards of their accounting, compliance, and financial data. The user is the Kittelson Accounting Department and their executives. The tool is designed as a decision support system that enables leadership to manage the complex and sometimes conflicting priorities of financial stewardship, regulatory compliance, and employee rewards. This project will use Kittelson's own databse system 
 
 ***
-
-**Feature List**
+# Feature List
 
 (Charles Riesmeyer)
 
