@@ -12,7 +12,7 @@
 
 Features Covered: The dashboards are being displayed for users with the "Board Role". They are able to see 6 different outputs but no inputs are allowed. If they click on a category they are able to expand it and see the associated graph. 
  * The user can click on one of the visualized outputs to see more details for that output
- * The user can click on their profile in the top right to log-in or see account details
+ * The user can click on their profile in the top right to log-out
 
 Scenario 1. User clicks on Bonus Pool category and are able to see the visualized chart. 
 
