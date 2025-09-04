@@ -81,3 +81,16 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
         * Spring Boot - API and backend in Java
         * Python ML Library (huggingface/scikit learn) - Used for forecasting model
    * Hosting platform - Microsoft Azure Cloud
+
+***
+
+# User Roles
+ (Tyler Gregory)
+* Admin
+      ** Administrator who can assign roles, alter data, has unfettered access to the system.
+* Accounting
+      ** Full access & transparency, has full access to changing to inputs and alteration of data
+*Pulse
+      ** Summary level access with limited input alteration than accounting users
+*Board
+      ** Read only access to visual summaries, dashboards; it has no scenario control
