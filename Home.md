@@ -87,10 +87,10 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 # User Roles
  (Tyler Gregory)
 * Admin
-      ** Administrator who can assign roles, alter data, has unfettered access to the system.
+      * Administrator who can assign roles, alter data, has unfettered access to the system.
 * Accounting
-      ** Full access & transparency, has full access to changing to inputs and alteration of data
+      * Full access & transparency, has full access to changing to inputs and alteration of data
 *Pulse
-      ** Summary level access with limited input alteration than accounting users
+      * Summary level access with limited input alteration than accounting users
 *Board
-      ** Read only access to visual summaries, dashboards; it has no scenario control
+      * Read only access to visual summaries, dashboards; it has no scenario control
