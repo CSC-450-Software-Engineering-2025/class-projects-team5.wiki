@@ -93,3 +93,8 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
        Summary level access with limited input alteration than accounting users
 * Board:
        Read only access to visual summaries, dashboards; it has no scenario control
+
+***
+
+# User Flow Diagram
+<img width="763" height="461" alt="Screenshot 2025-09-05 122158" src="https://github.com/user-attachments/assets/cc109ead-1dce-40de-87ce-a7275da01e84" />
