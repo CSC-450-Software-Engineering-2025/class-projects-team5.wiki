@@ -1,5 +1,33 @@
 **Accounting Role Dashboard (Dimitri and Tyler)**
 
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/1dae1cc3-e8cc-46f5-9ec7-7eaf3650162a" width="350" /></td>
+    <td><img src="https://github.com/user-attachments/assets/afb8ba94-ecd9-482a-8ce8-0fbf9cb522c4" width="350" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/77627470-b756-4ef6-b6ad-5415839aa691" width="350" /></td>
+    <td><img src="https://github.com/user-attachments/assets/a308e6e7-7d4e-4fd2-925d-5c847c829ec5" width="350" /></td>
+  </tr>
+</table>
+
+
+Features Covered: 
+The dashboards are being displayed for users with the "Accountant" role. 
+
+Users under the accountant category are able to toggle different inputs and view the resulting financial charts. Charts change as inputs are inserted with a live view of the resulting charts. 
+
+ * Accountants have full access to toggle all input fields 
+ * Live display of financial charts for all categories 
+
+
+Scenarios: 
+
+ * Accountant inputs all financial text fields and forecasted financial information and charts are displayed
+ * Accountant enters text input rather than numerical inputs and the screen displays a error message to input only numerical data
+
+
+
 ***
 
 **Pulse Dashboard (Liam and Victor)**
