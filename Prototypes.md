@@ -36,7 +36,12 @@ Scenarios:
 
 <img width="725" height="450" alt="Screenshot 2025-09-04 at 1 22 04 PM" src="https://github.com/user-attachments/assets/f5e78898-c171-44f9-8fc2-80b703176292" />
 
+Features Covered: 
+The dashboards are being displayed for users with the "Pulse" role. 
 
+Users under the Pulse role are able to see a basic access to the system and have a more limited access compared to that of the accounting role. They will be able to change temporary inputs to see temporary changes with specific variables.
+ * Those with the pulse role will have limited access to the inputs
+ * Those with the pulse role will have a live display of financial charts for all categories 
 
 ***
 
