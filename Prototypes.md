@@ -75,10 +75,10 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 **Admin Controls (Tyler and Dimitri)**
 
 ***User Management Page***
-<img width="1425" height="936" alt="Screenshot 2025-09-07 194841" src="https://github.com/user-attachments/assets/ff1ab730-038b-4905-ab28-85e747591bf9" />
+<img width="1000" height="500" alt="Screenshot 2025-09-07 194841" src="https://github.com/user-attachments/assets/ff1ab730-038b-4905-ab28-85e747591bf9" />
 
 ***User Management - Add User Feature***
-<img width="1438" height="934" alt="Screenshot 2025-09-07 195208" src="https://github.com/user-attachments/assets/cf73e8d0-23ee-474a-a86b-e421811cefa4" />
+<img width="1000" height="500" alt="Screenshot 2025-09-07 195208" src="https://github.com/user-attachments/assets/cf73e8d0-23ee-474a-a86b-e421811cefa4" />
 
 ***Usage History Page***
 <img width="1000" height="450" alt="Screenshot 2025-09-07 185848" src="https://github.com/user-attachments/assets/6c51c0a9-f6b0-4382-bb1b-4931b8854f82" />
