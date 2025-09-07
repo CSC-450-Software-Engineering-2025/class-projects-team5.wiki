@@ -70,3 +70,4 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 
 <img width="466" height="152" alt="Screenshot 2025-09-04 125336" src="https://github.com/user-attachments/assets/5d1d36ae-858e-485a-9e3f-c3f8c60cffda" />
 
+**Admin Controls (Tyler and Dimitri)**
