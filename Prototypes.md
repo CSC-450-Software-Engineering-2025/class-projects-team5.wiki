@@ -47,9 +47,9 @@ Users under the Pulse role are able to see a basic access to the system and have
  * Those with the pulse role will have limited access to the inputs
  * Those with the pulse role will have a live display of financial charts for all categories 
 
-Scenario 1:
+Scenarios:
  * User is able to change certain inputs temporarily to see different inputs, this basically just runs the nessacary calculations with different inputs
-Scenario 2: 
+ 
 * The user is able to see different graphs that pertain to the selected inputs
 
 ***
