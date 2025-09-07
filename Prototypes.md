@@ -70,22 +70,22 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 
 <img width="466" height="152" alt="Screenshot 2025-09-04 125336" src="https://github.com/user-attachments/assets/5d1d36ae-858e-485a-9e3f-c3f8c60cffda" />
 
+***
+
 **Admin Controls (Tyler and Dimitri)**
 <img width="1039" height="581" alt="Screenshot 2025-09-07 174346" src="https://github.com/user-attachments/assets/887ed2a8-3021-48ba-a848-356893d3b362" />
 <img width="1042" height="582" alt="Screenshot 2025-09-07 174432" src="https://github.com/user-attachments/assets/67972c77-46b5-4dc9-906e-822adbdf343d" />
 
 Features Covered: 
-The dashboards are being displayed for users with the "Accountant" role. 
-
-Users under the accountant category are able to toggle different inputs and view the resulting financial charts. Charts change as inputs are inserted with a live view of the resulting charts. 
-
- * Accountants have full access to toggle all input fields 
- * Live display of financial charts for all categories 
+* The system will distinguish between user permissions
+* The system will produce audit trails
+* The system will follow compliance regulations
 
 
 Scenarios: 
 
- * Accountant inputs all financial text fields and forecasted financial information and charts are displayed
- * Accountant enters text input rather than numerical inputs and the screen displays a error message to input only numerical data
+ * An admin may toggle between user management and usage history by clicking the switch
+ * From the user management page an admin can add a user by selecting the edit button (top right-hand corner) and subsequently selecting 'add user'. They can then create a new user by providing a corresponding email and user role. The new user will then be sent an email to create a password.
+ * From the user management page an admin can delete a user by selecting the edit button (top right-hand corner) and subsequently selecting 'delete user'. An admin may then select a user from the table to delete, removing them from the system.
 
 ***
