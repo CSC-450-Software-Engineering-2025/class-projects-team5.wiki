@@ -1,4 +1,5 @@
-**User Flow Diagram**
+**User Flow Diagram (Tyler and Dimitri)**
+
 <img width="671" height="473" alt="Screenshot 2025-09-07 163553" src="https://github.com/user-attachments/assets/492a354a-1604-45f8-b2eb-883019d99a60" />
 
 **Accounting Role Dashboard (Dimitri and Tyler)**
