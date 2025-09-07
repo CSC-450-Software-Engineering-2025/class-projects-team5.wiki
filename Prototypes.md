@@ -73,8 +73,14 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 ***
 
 **Admin Controls (Tyler and Dimitri)**
-<img width="1000" height="500" alt="Screenshot 2025-09-07 185219" src="https://github.com/user-attachments/assets/89104b5c-bd31-4e0b-bb04-38092edc2f54" />
 
+***User Management Page***
+<img width="1425" height="936" alt="Screenshot 2025-09-07 194841" src="https://github.com/user-attachments/assets/ff1ab730-038b-4905-ab28-85e747591bf9" />
+
+***User Management - Add User Feature***
+<img width="1438" height="934" alt="Screenshot 2025-09-07 195208" src="https://github.com/user-attachments/assets/cf73e8d0-23ee-474a-a86b-e421811cefa4" />
+
+***Usage History Page***
 <img width="1000" height="450" alt="Screenshot 2025-09-07 185848" src="https://github.com/user-attachments/assets/6c51c0a9-f6b0-4382-bb1b-4931b8854f82" />
 
 Features Covered: 
@@ -85,9 +91,9 @@ Features Covered:
 
 Scenarios: 
 
- * An admin may toggle between user management and usage history by clicking the switch
- * From _User Management_ an admin can add a user by selecting the edit button (top right-hand corner) and subsequently selecting 'add user'. They can then create a new user by providing a corresponding email and user role. The new user will then be sent an email to create a password.
- * From _User Management_ an admin can delete a user by selecting the edit button (top right-hand corner) and subsequently selecting 'delete user'. An admin may then select a user from the table to delete, removing them from the system.
- * From _Usage History_ an admin can view the details of a particular user seen in the logs by selecting the drop-down arrow.
+ * An admin may toggle between _User Management_ and _Usage History_ by clicking the switch
+ * From _User Management_ an admin can add a user by selecting the add user button. They can then create a new user by providing a corresponding email and user role. The new user will then be sent an email to create a password.
+ * From _User Management_ an admin can delete a user by selecting the delete button to the right of a user's information in the users table.
+ * From _Usage History_ an admin can view the details of a particular user seen in the logs by selecting the drop-down arrow in the corresponding row.
 
 ***
