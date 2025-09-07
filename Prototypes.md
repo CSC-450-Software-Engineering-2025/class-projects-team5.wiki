@@ -85,7 +85,8 @@ Features Covered:
 Scenarios: 
 
  * An admin may toggle between user management and usage history by clicking the switch
- * From the user management page an admin can add a user by selecting the edit button (top right-hand corner) and subsequently selecting 'add user'. They can then create a new user by providing a corresponding email and user role. The new user will then be sent an email to create a password.
- * From the user management page an admin can delete a user by selecting the edit button (top right-hand corner) and subsequently selecting 'delete user'. An admin may then select a user from the table to delete, removing them from the system.
+ * From _User Management_ an admin can add a user by selecting the edit button (top right-hand corner) and subsequently selecting 'add user'. They can then create a new user by providing a corresponding email and user role. The new user will then be sent an email to create a password.
+ * From _User Management_ an admin can delete a user by selecting the edit button (top right-hand corner) and subsequently selecting 'delete user'. An admin may then select a user from the table to delete, removing them from the system.
+ * From _Usage History_ an admin can view the details of a particular user seen in the logs by selecting the drop-down arrow.
 
 ***
