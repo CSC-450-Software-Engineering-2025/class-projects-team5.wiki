@@ -75,7 +75,7 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 **Admin Controls (Tyler and Dimitri)**
 <img width="1000" height="500" alt="Screenshot 2025-09-07 185219" src="https://github.com/user-attachments/assets/89104b5c-bd31-4e0b-bb04-38092edc2f54" />
 
-<img width="1042" height="582" alt="Screenshot 2025-09-07 174432" src="https://github.com/user-attachments/assets/67972c77-46b5-4dc9-906e-822adbdf343d" />
+<img width="1000" height="450" alt="Screenshot 2025-09-07 185848" src="https://github.com/user-attachments/assets/6c51c0a9-f6b0-4382-bb1b-4931b8854f82" />
 
 Features Covered: 
 * The system will distinguish between user permissions
