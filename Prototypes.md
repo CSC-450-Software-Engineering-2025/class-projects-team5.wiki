@@ -71,9 +71,5 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 <img width="466" height="152" alt="Screenshot 2025-09-04 125336" src="https://github.com/user-attachments/assets/5d1d36ae-858e-485a-9e3f-c3f8c60cffda" />
 
 **Admin Controls (Tyler and Dimitri)**
-<table>
-  <tr>
-    <td><img width="1039" height="581" alt="Screenshot 2025-09-07 174346" src="https://github.com/user-attachments/assets/e51509d1-e7b7-44c1-9070-11a99e234804" /></td>
-    <td><img width="1042" height="582" alt="Screenshot 2025-09-07 174432" src="https://github.com/user-attachments/assets/f0590d84-8346-46d9-a8af-904bbadbb391" /></td>
-  </tr>
-</table>
+<img width="1039" height="581" alt="Screenshot 2025-09-07 174346" src="https://github.com/user-attachments/assets/887ed2a8-3021-48ba-a848-356893d3b362" />
+<img width="1042" height="582" alt="Screenshot 2025-09-07 174432" src="https://github.com/user-attachments/assets/67972c77-46b5-4dc9-906e-822adbdf343d" />
