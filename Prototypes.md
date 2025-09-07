@@ -73,3 +73,19 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 **Admin Controls (Tyler and Dimitri)**
 <img width="1039" height="581" alt="Screenshot 2025-09-07 174346" src="https://github.com/user-attachments/assets/887ed2a8-3021-48ba-a848-356893d3b362" />
 <img width="1042" height="582" alt="Screenshot 2025-09-07 174432" src="https://github.com/user-attachments/assets/67972c77-46b5-4dc9-906e-822adbdf343d" />
+
+Features Covered: 
+The dashboards are being displayed for users with the "Accountant" role. 
+
+Users under the accountant category are able to toggle different inputs and view the resulting financial charts. Charts change as inputs are inserted with a live view of the resulting charts. 
+
+ * Accountants have full access to toggle all input fields 
+ * Live display of financial charts for all categories 
+
+
+Scenarios: 
+
+ * Accountant inputs all financial text fields and forecasted financial information and charts are displayed
+ * Accountant enters text input rather than numerical inputs and the screen displays a error message to input only numerical data
+
+***
