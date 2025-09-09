@@ -11,7 +11,6 @@
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/77627470-b756-4ef6-b6ad-5415839aa691" width="350" /></td>
-    <td><img src="https://github.com/user-attachments/assets/a308e6e7-7d4e-4fd2-925d-5c847c829ec5" width="350" /></td>
   </tr>
 </table>
 
