@@ -1,10 +1,10 @@
 **Latest Kittelson Prototypes**
 <table>
   <tr>
-    <td><img width="1270" height="807" alt="Screenshot 2025-09-10 at 12 21 29 PM" src="https://github.com/user-attachments/assets/10814ac9-faae-4277-ac0f-9768484d39d7" /></td>
+    <td><img width="1200" height="750" alt="Screenshot 2025-09-10 at 12 21 29 PM" src="https://github.com/user-attachments/assets/10814ac9-faae-4277-ac0f-9768484d39d7" /></td>
   </tr>
   <tr>
-    <td><img width="1271" height="808" alt="Screenshot 2025-09-10 at 12 21 17 PM" src="https://github.com/user-attachments/assets/a2c0612a-8697-47b6-a01f-eed077c96ee3" /></td>
+    <td><img width="1200" height="750" alt="Screenshot 2025-09-10 at 12 21 17 PM" src="https://github.com/user-attachments/assets/a2c0612a-8697-47b6-a01f-eed077c96ee3" /></td>
   </tr>
 <table>
 
