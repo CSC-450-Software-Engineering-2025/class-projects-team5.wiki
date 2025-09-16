@@ -87,7 +87,7 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 [You are not able to change these parameters.pdf](https://github.com/user-attachments/files/22368774/You.are.not.able.to.change.these.parameters.pdf)
 ="16
 <img width="1228" height="687" alt="Screenshot 2025-09-16 at 6 23 43 PM" src="https://github.com/user-attachments/assets/101edac0-8c57-43ff-a12e-0d9536f8ef69" />
-14" alt="image" src="https://github.com/user-attachments/assets/e374113f-fd09-4f28-8d9a-3312e112627a" />***
+We updated our prototypes to include a box on the top that says error and gives the user a reason why they are receiving the error. We state the User does not have access to alter parameters.
 
 **Admin Controls (Tyler and Dimitri)**
 
