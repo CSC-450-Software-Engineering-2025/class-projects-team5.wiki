@@ -83,8 +83,9 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 **Dashboard Error Page (Bare and Charlie)**
 
 <img width="466" height="152" alt="Screenshot 2025-09-04 125336" src="https://github.com/user-attachments/assets/5d1d36ae-858e-485a-9e3f-c3f8c60cffda" />
-
-***
+<img width="2540" height
+[You are not able to change these parameters.pdf](https://github.com/user-attachments/files/22368774/You.are.not.able.to.change.these.parameters.pdf)
+="1614" alt="image" src="https://github.com/user-attachments/assets/e374113f-fd09-4f28-8d9a-3312e112627a" />***
 
 **Admin Controls (Tyler and Dimitri)**
 
