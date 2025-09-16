@@ -36,6 +36,9 @@ Users under the accountant category are able to toggle different inputs and view
  * Live display of financial charts for all categories 
 
 
+We have updated our prototypes to remove figure 4 which was a duplicate of 2. 
+
+
 Scenarios: 
 
  * Accountant inputs all financial text fields and forecasted financial information and charts are displayed
