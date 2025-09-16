@@ -85,7 +85,9 @@ Scenario 1. User clicks on Bonus Pool category and are able to see the visualize
 <img width="466" height="152" alt="Screenshot 2025-09-04 125336" src="https://github.com/user-attachments/assets/5d1d36ae-858e-485a-9e3f-c3f8c60cffda" />
 <img width="2540" height
 [You are not able to change these parameters.pdf](https://github.com/user-attachments/files/22368774/You.are.not.able.to.change.these.parameters.pdf)
-="1614" alt="image" src="https://github.com/user-attachments/assets/e374113f-fd09-4f28-8d9a-3312e112627a" />***
+="16
+<img width="1228" height="687" alt="Screenshot 2025-09-16 at 6 23 43 PM" src="https://github.com/user-attachments/assets/101edac0-8c57-43ff-a12e-0d9536f8ef69" />
+14" alt="image" src="https://github.com/user-attachments/assets/e374113f-fd09-4f28-8d9a-3312e112627a" />***
 
 **Admin Controls (Tyler and Dimitri)**
 
