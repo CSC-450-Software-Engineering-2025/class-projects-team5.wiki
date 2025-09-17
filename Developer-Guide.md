@@ -4,7 +4,7 @@ This document walks you through setting up your development environment for our 
 
 ## C\# ASP.NET ##
 * Install "ASP.NET and web development" in VS Code
-* Youtube Tutorial: https://www.youtube.com/watch?v=BfEjDD8mWYg
+* Youtube Tutorial: https://www.youtube.com/watch?v=38GNKtclDdE
 * Official docs: https://learn.microsoft.com/aspnet/core
 
 ## SQL Server Management Studio ##
