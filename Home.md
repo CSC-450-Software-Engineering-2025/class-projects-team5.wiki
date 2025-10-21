@@ -55,7 +55,7 @@ The Kittelson Financial Forecasting Tool is a Power-BI tool to display dashboard
 
 * Joshua Bare - jbb2525@uncw.edu (Project Manager)
 * Charlie Riesmeyer - C.riesmeyer7@outlook.com (Lead Developer)
-* Liam Frey - lmf4222@uncw.edu (Developer)
+* Liam Frey (lmfrey10) - lmf4222@uncw.edu (Developer)
 * Tyler Gregory (yapperman) - tmg8962@uncw.edu (Developer)
 * Dimitri Montgomery - djm9825@uncw.edu (Developer)
 * Victor Stoneburner - vts2963@uncw.edu (Developer)
