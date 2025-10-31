@@ -1,7 +1,9 @@
+# Sprint 1 retrospective
+
 What went well in the sprint?
 
 We were able to communicate and figure out who wanted to take what feature
-Group meetings in person
+Group meetings in person# 
 What could be improved?
 
 We need to improve the structure and frequency of meetings to be more orgnaized
