@@ -18,3 +18,7 @@ We outlined the current software architecture to make sure we are all aligned wi
 ***
 
 # Sprint 2 Retrospective
+
+* Members Present: Liam, Charlie, Tyler, Victor, Joshua, Dimitri
+
+*
