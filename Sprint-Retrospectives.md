@@ -21,4 +21,8 @@ We outlined the current software architecture to make sure we are all aligned wi
 
 * Members Present: Liam, Charlie, Tyler, Victor, Joshua, Dimitri
 
-*
+* What went well in this sprint? This sprint we executed on our new meeting schedule which helped increase productivity immensely. The final features were completed with time to spare. The backend functions as expected and the front end looks exactly the way that the customer expects it to.
+
+* What could be improved? As a group we have confidently perfected the process of collaboration. The only area that we could improve on is working on our communication with the customer. We have made progress towards improving with this but there is always room to improve in this area.
+
+* What will we commit to improve in the next sprint? In the next sprint we will continue to work on working together in a complete and timely manner. We also will work together on completing the project and handing off the final product to Kittleson. This includes finalizing the UI and dockerizing the files for the hand off. 
